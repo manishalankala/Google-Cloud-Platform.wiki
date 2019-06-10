@@ -272,5 +272,132 @@ Usage: /bin/knife (options)
 
 
 
+** EC2 COMMANDS **
+knife ec2 ami list (options)
+knife ec2 flavor list (options)
+knife ec2 server create (options)
+knife ec2 server delete SERVER [SERVER] (options)
+knife ec2 server list (options)
+** ENVIRONMENT COMMANDS **
+knife environment compare [ENVIRONMENT..] (options)
+knife environment create ENVIRONMENT (options)
+knife environment delete ENVIRONMENT (options)
+knife environment edit ENVIRONMENT (options)
+knife environment from file FILE [FILE..] (options)
+knife environment list (options)
+knife environment show ENVIRONMENT (options)
+** EXEC COMMANDS **
+knife exec [SCRIPT] (options)
+** GOOGLE COMMANDS **
+knife google disk create NAME --gce-disk-size N (options)
+knife google disk delete NAME [NAME] (options)
+knife google disk list
+knife google project quotas
+knife google region list
+knife google region quotas
+knife google server create NAME -m MACHINE_TYPE -I IMAGE (options)
+knife google server delete INSTANCE_NAME [INSTANCE_NAME] (options)
+knife google server list
+knife google server show INSTANCE_NAME (options)
+knife google zone list
+** JOB COMMANDS **
+knife job list
+knife job output <job id> <node> [<node> ...]
+knife job start <command> [<node> <node> ...]
+knife job status <job id>
+** KNIFE COMMANDS **
+Usage: /bin/knife (options)
+
+
+
+
+
+
+
+
+
+
+** COMMAND COMMANDS **
+Usage: /bin/knife (options)
+** CONFIG COMMANDS **
+knife config get [OPTION...] (options)
+Displays the value of Chef::Config[OPTION] (or all config values)
+knife config get-profile
+knife config list-profiles (options)
+knife config use-profile PROFILE
+** CONFIGURE COMMANDS **
+knife configure (options)
+knife configure client DIRECTORY
+** COOKBOOK COMMANDS **
+knife cookbook bulk delete REGEX (options)
+knife cookbook delete COOKBOOK VERSION (options)
+knife cookbook download COOKBOOK [VERSION] (options)
+knife cookbook list (options)
+knife cookbook metadata COOKBOOK (options)
+knife cookbook metadata from FILE (options)
+knife cookbook show COOKBOOK [VERSION] [PART] [FILENAME] (options)
+knife cookbook upload [COOKBOOKS...] (options)
+** DATA BAG COMMANDS **
+** OPSCODE HOSTED CHEF ACCESS CONTROL COMMANDS **
+knife acl add MEMBER_TYPE MEMBER_NAME OBJECT_TYPE OBJECT_NAME PERMS
+knife acl bulk add MEMBER_TYPE MEMBER_NAME OBJECT_TYPE REGEX PERMS
+knife acl bulk remove MEMBER_TYPE MEMBER_NAME OBJECT_TYPE REGEX PERMS
+knife acl remove MEMBER_TYPE MEMBER_NAME OBJECT_TYPE OBJECT_NAME PERMS
+knife acl show OBJECT_TYPE OBJECT_NAME
+knife group add MEMBER_TYPE MEMBER_NAME GROUP_NAME
+knife group create GROUP_NAME
+knife group destroy GROUP_NAME
+knife group list
+knife group remove MEMBER_TYPE MEMBER_NAME GROUP_NAME
+knife group show GROUP_NAME
+knife user dissociate USERNAMES
+knife user invite add USERNAMES
+knife user invite list
+knife user invite recind [USERNAMES] (options)
+** BASE COMMANDS **
+Usage: /bin/knife (options)
+** BOOTSTRAP COMMANDS **
+knife bootstrap [PROTOCOL://][USER@]FQDN (options)
+knife bootstrap windows ssh FQDN (options)
+knife bootstrap windows winrm FQDN (options)
+** CLIENT COMMANDS **
+knife client bulk delete REGEX (options)
+knife client create CLIENTNAME (options)
+knife client delete [CLIENT [CLIENT]] (options)
+knife client edit CLIENT (options)
+knife client key create CLIENT (options)
+knife client key delete CLIENT KEYNAME (options)
+knife client key edit CLIENT KEYNAME (options)
+knife client key list CLIENT (options)
+knife client key show CLIENT KEYNAME (options)
+knife client list (options)
+knife client reregister CLIENT (options)
+knife client show CLIENT (options)
+knife data bag create BAG [ITEM] (options)
+knife data bag delete BAG [ITEM] (options)
+knife data bag edit BAG ITEM (options)
+knife data bag from file BAG FILE|FOLDER [FILE|FOLDER..] (options)
+knife data bag list (options)
+knife data bag show BAG [ITEM] (options)
+
+
+
+#  CHEF ORGANIZATION MANAGEMENT COMMANDS **
+knife opc org create ORG_SHORT_NAME ORG_FULL_NAME (options)
+knife opc org delete ORG_NAME
+knife opc org edit ORG
+knife opc org list
+knife opc org show ORGNAME
+knife opc org user add ORG_NAME USER_NAME
+knife opc org user remove ORG_NAME USER_NAME
+knife opc user create USERNAME FIRST_NAME [MIDDLE_NAME] LAST_NAME EMAIL PASSWORD
+knife opc user delete USERNAME [-d] [-R]
+knife opc user edit USERNAME
+knife opc user list
+knife opc user password USERNAME [PASSWORD | --enable-external-auth]
+knife opc user show USERNAME
+
+
+
 
 
